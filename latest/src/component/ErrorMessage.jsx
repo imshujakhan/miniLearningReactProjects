@@ -1,0 +1,4 @@
+function ErrorMessage({ foodItems }) {
+  return <div>{foodItems.length === 0 && <h3>I am still hungary.</h3>}</div>;
+}
+export default ErrorMessage;

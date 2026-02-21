@@ -1,0 +1,13 @@
+.butttonsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.button {
+  width: 45px;
+  height: 45px;
+  margin: 3px;
+  border-color: rgb(181, 190, 190);
+  background-color: #c7d5d296;
+}

@@ -1,0 +1,112 @@
+/* Container styling */
+.container {
+  max-width: 600px;
+  margin: 50px auto;
+  background-color: #fefefe;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  font-family: "Arial", sans-serif;
+}
+
+/* Header */
+.heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.heading h1 {
+  font-size: 2rem;
+  color: #333;
+}
+
+.heading button {
+  padding: 8px 16px;
+  background-color: #ff4d4f;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.heading button:hover {
+  background-color: #e04344;
+}
+
+/* Input Field */
+.inputField {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.inputField input[type="text"],
+.inputField input[type="date"] {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.inputField button {
+  padding: 8px 12px;
+  background-color: #1890ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  font-size: 1.2rem;
+  transition: 0.3s;
+}
+
+.inputField button:hover {
+  background-color: #0c7cd5;
+}
+
+/* Todo List Table */
+.todoslist table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.todoslist td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.todoslist tr:last-child td {
+  border-bottom: none;
+}
+
+/* Delete button */
+.todoslist button {
+  background-color: #ff4d4f;
+  color: #fff;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.todoslist button:hover {
+  background-color: #e04344;
+}
+
+/* Responsive */
+@media screen and (max-width: 500px) {
+  .inputField {
+    flex-direction: column;
+  }
+
+  .inputField button {
+    width: 100%;
+  }
+}

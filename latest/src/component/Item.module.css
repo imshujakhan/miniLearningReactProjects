@@ -1,0 +1,13 @@
+.sk-item {
+  display: flex;
+  justify-content: space-between; /* span left, button right */
+  align-items: center; /* vertical alignment */
+}
+
+.sk-span {
+  font-weight: 500;
+  color: orangered;
+}
+.button {
+  float: right;
+}
